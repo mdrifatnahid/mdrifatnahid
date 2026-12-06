@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rifat
 
-<!--
-**mdrifatnahid/mdrifatnahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in Control Microsystems Micro-electronics at the University of Bremen, focusing on IC design and monolithic 3D integration.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Master's project: methodology for hierarchical monolithic 3D IC design using MIVs (Cadence, PPA analysis)
+- Practicing Python and Tcl scripting to automate design flows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Python-for-VLSI](https://github.com/mdrifatnahid/Python-for-VLSI): Python exercises for IC design automation
+
+## Skills
+Cadence tools · Digital IC design · Python· Tcl 
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/mdrifatnahid/) · mdrifat.nahid@yahoo.com
